@@ -1,0 +1,21 @@
+server:
+  port: 8081
+
+spring:
+  datasource:
+    url: jdbc:mysql://localhost:3309/soundwave
+    username: root
+    password: 280825
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+
+youtube:
+  api-key: AIzaSyB3zqZ6MLbpwK3_HY0zFX18xweyx-OOII8
+  api-url: https://www.googleapis.com/youtube/v3
+
+jwt:
+  secret: soundwave-super-secret-key-2024-minimum-32-chars
+  expiration: 604800000
